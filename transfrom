@@ -1,70 +1,63 @@
-
 <!DOCTYPE html>
 <html lang="zh-CN">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>网站中转页，用来到达更多神奇的地方</title>
 
     <style>
-        * {
-            box-sizing: border-box;
-        }
+      * {
+        box-sizing: border-box;
+      }
 
-        body {
-            background-color: #3BE186;
-            margin: 0;
-            padding: 0;
-            min-height: 100vh;
+      body {
+        background-color: #3be186;
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
 
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
 
-            font-family: Arial, sans-serif;
-            color: #000;
-        }
+        font-family: Arial, sans-serif;
+        color: #000;
+      }
 
-        .container {
-            text-align: center;
-        }
+      .container {
+        text-align: center;
+      }
 
-        h1 {
-            font-size: 36px;
-            margin-bottom: 30px;
-            text-shadow: 1px 1px 1px #2c8631;
-        }
+      h1 {
+        font-size: 36px;
+        margin-bottom: 30px;
+        text-shadow: 1px 1px 1px #2c8631;
+      }
 
-        a {
-            font-size: 18px;
-            color: #0000EE;
-            text-decoration: underline;
-        }
+      a {
+        font-size: 18px;
+        color: #0000ee;
+        text-decoration: underline;
+      }
 
-        a:hover {
-            color: #551A8B;
-        }
+      a:hover {
+        color: #551a8b;
+      }
 
-        img {
-            width: 300px;
-            height: 240px;
-            object-fit: contain;
-            max-width: 100%;
-        }
+      img {
+        width: 300px;
+        height: 240px;
+        object-fit: contain;
+        max-width: 100%;
+      }
     </style>
-</head>
+  </head>
 
-<body>
-
+  <body>
     <div class="container">
-
-        <img src="./车.png" alt="网站图片">
-
+      <img src="./车.png" alt="网站图片" />
     </div>
-
-</body>
-
+  </body>
 </html>
